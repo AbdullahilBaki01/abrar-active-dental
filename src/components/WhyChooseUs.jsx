@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ShieldCheck, Award, Scan, HeartHandshake, Eye, Clock, ChevronDown } from 'lucide-react';
+import { ShieldCheck, Award, HeartHandshake, Eye, Clock, ChevronDown } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export default function WhyChooseUs() {
@@ -18,12 +18,6 @@ export default function WhyChooseUs() {
       title: t('whyUs.point2Title'),
       desc: t('whyUs.point2Desc'),
       highlight: isBn ? 'বিএমডিসি রেজিস্টার্ড' : 'BMDC Registered',
-    },
-    {
-      icon: Scan,
-      title: t('whyUs.point3Title'),
-      desc: t('whyUs.point3Desc'),
-      highlight: isBn ? 'ডিজিটাল এক্স-রে' : 'Digital X-Ray',
     },
     {
       icon: HeartHandshake,
@@ -108,7 +102,7 @@ export default function WhyChooseUs() {
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] min-h-[44px]"
+              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] min-h-[44px]"
             >
               <span>{showAll ? t('whyUs.seeLess') : `${t('whyUs.seeMore')} (${points.length})`}</span>
               <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`} />

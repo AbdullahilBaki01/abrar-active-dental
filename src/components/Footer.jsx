@@ -4,6 +4,7 @@ import { Facebook, Phone, MapPin, Clock, Heart, Shield } from 'lucide-react';
 import { clinicData } from '../data/clinic';
 import { servicesData } from '../data/services';
 import { useLanguage } from '../i18n/LanguageContext';
+import Logo from './Logo';
 
 export default function Footer() {
   const { t, isBn } = useLanguage();
@@ -17,21 +18,8 @@ export default function Footer() {
           
           {/* Col 1: Brand Info (5 cols) */}
           <div className="lg:col-span-5">
-            <Link to="/" className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-2xl bg-[#072444] border border-cyan-400/30 flex items-center justify-center text-white shadow-md">
-                <svg className="w-6 h-6 text-cyan-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path d="M12 2C8.5 2 6 4.5 6 8c0 4 2 7 3 11 0.5 2 1.5 3 3 3s2.5-1 3-3c1-4 3-7 3-11 0-3.5-2.5-6-6-6z" fill="currentColor" fillOpacity="0.15"/>
-                  <path d="M12 2C8.5 2 6 4.5 6 8c0 4 2 7 3 11 0.5 2 1.5 3 3 3s2.5-1 3-3c1-4 3-7 3-11 0-3.5-2.5-6-6-6z" />
-                </svg>
-              </div>
-              <div>
-                <span className="text-xl font-black text-white block">
-                  {isBn ? clinicData.nameBn : clinicData.name}
-                </span>
-                <span className="text-xs text-sky-400 font-medium">
-                  {isBn ? clinicData.taglineBn : clinicData.tagline}
-                </span>
-              </div>
+            <Link to="/" className="inline-block mb-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-2xl">
+              <Logo variant="footer" />
             </Link>
 
             <p className="text-sm text-slate-400 leading-relaxed mb-6 max-w-sm">
@@ -75,6 +63,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/#calculator" className="hover:text-[#8DD0F5] transition-colors">
+                  {t('nav.calculator')}
+                </Link>
+              </li>
+              <li>
                 <Link to="/#why-us" className="hover:text-[#8DD0F5] transition-colors">
                   {t('nav.whyUs')}
                 </Link>
@@ -82,11 +75,6 @@ export default function Footer() {
               <li>
                 <Link to="/#doctors" className="hover:text-[#8DD0F5] transition-colors">
                   {t('nav.doctors')}
-                </Link>
-              </li>
-              <li>
-                <Link to="/#gallery" className="hover:text-[#8DD0F5] transition-colors">
-                  {t('nav.gallery')}
                 </Link>
               </li>
               <li>

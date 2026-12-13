@@ -33,6 +33,17 @@ section[id] {
   will-change: transform;
 }
 
+.animate-marquee-bg {
+  display: flex;
+  width: max-content;
+  animation: marquee-drift 28s linear infinite;
+  will-change: transform;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
 /* Respect user's motion preferences */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -62,6 +73,17 @@ section[id] {
   button, input, select, textarea {
     font-family: inherit;
   }
+
+  /* Custom focus-visible fallback for keyboard navigation only */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #0284c7;
+    outline-offset: 2px;
+  }
 }
 
 /* Switch font stack seamlessly when Bengali language is active */
@@ -84,14 +106,4 @@ html[lang="bn"] textarea {
 /* iOS Safe Area bottom spacing for bottom sticky nav */
 .pb-safe {
   padding-bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
-}
-
-/* Custom focus ring styling for WCAG AA compliance */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-  outline: 2px solid #0284c7;
-  outline-offset: 2px;
 }

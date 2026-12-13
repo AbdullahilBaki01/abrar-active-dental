@@ -4,8 +4,8 @@ import SEO from '../components/SEO';
 import Hero from '../components/Hero';
 import WhyChooseUs from '../components/WhyChooseUs';
 import Services from '../components/Services';
+import PricingCalculator from '../components/PricingCalculator';
 import Doctors from '../components/Doctors';
-import Gallery from '../components/Gallery';
 import Reviews from '../components/Reviews';
 import FAQ from '../components/FAQ';
 import AppointmentForm from '../components/AppointmentForm';
@@ -19,6 +19,7 @@ export default function Home() {
   const [searchParams] = useSearchParams();
   const [selectedService, setSelectedService] = useState('');
   const [selectedDoctor, setSelectedDoctor] = useState('');
+  const [initialNotes, setInitialNotes] = useState('');
 
   useEffect(() => {
     const service = searchParams.get('service');
@@ -33,6 +34,11 @@ export default function Home() {
 
   const handleSelectDoctor = (doctorId) => {
     setSelectedDoctor(doctorId);
+  };
+
+  const handleBookWithEstimate = ({ serviceId, notes }) => {
+    if (serviceId) setSelectedService(serviceId);
+    if (notes) setInitialNotes(notes);
   };
 
   return (
@@ -53,13 +59,13 @@ export default function Home() {
         {/* Services Grid (Data-driven) */}
         <Services onSelectService={handleSelectService} />
 
+        {/* Treatment Pricing & Cost Calculator */}
+        <PricingCalculator onBookWithEstimate={handleBookWithEstimate} />
+
         {/* Doctors Profiles & Specialities */}
         <Doctors onSelectDoctor={handleSelectDoctor} />
 
-        {/* Clinic & Smile Gallery with Lightbox */}
-        <Gallery />
-
-        {/* Patient Reviews Carousel + Facebook Link */}
+        {/* Patient Reviews Carousel + Facebook Reels */}
         <Reviews />
 
         {/* FAQ Accordion */}
@@ -69,6 +75,7 @@ export default function Home() {
         <AppointmentForm
           initialService={selectedService}
           initialDoctor={selectedDoctor}
+          initialNotes={initialNotes}
         />
 
         {/* Contact, Hours & Google Map */}

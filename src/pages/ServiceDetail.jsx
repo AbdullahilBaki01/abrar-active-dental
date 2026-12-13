@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   ChevronRight,
   MessageCircle,
+  Calculator,
 } from 'lucide-react';
 import { servicesData } from '../data/services';
 import { clinicData } from '../data/clinic';
@@ -242,6 +243,14 @@ export default function ServiceDetail() {
                   <Calendar className="w-4 h-4" />
                   <span>{t('hero.ctaBook')}</span>
                 </button>
+
+                <Link
+                  to="/#calculator"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-semibold text-white bg-sky-500/30 hover:bg-sky-500/45 border border-sky-300/40 rounded-full transition-all min-h-[48px]"
+                >
+                  <Calculator className="w-4 h-4 text-cyan-200" />
+                  <span>{isBn ? 'খরচ হিসাব করুন' : 'Estimate Cost'}</span>
+                </Link>
 
                 <a
                   href={`tel:${clinicData.phoneRaw}`}

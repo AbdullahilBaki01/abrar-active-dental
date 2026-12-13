@@ -23,15 +23,6 @@ const galleryItems = [
     descBn: 'প্রতিটি রোগীর জন্য সিলযুক্ত জীবাণুমুক্ত পাউচে রাখা আন্তর্জাতিক মানের যন্ত্রপাতি।',
   },
   {
-    id: 3,
-    category: 'equipment',
-    src: '/images/gallery-3.svg',
-    titleEn: 'Digital RVG Dental Sensor & X-Ray',
-    titleBn: 'ডিজিটাল আরভিজি ডেন্টাল সেন্সর ও এক্স-রে',
-    descEn: 'Ultra-low radiation instant chairside digital imaging for accurate diagnosis.',
-    descBn: '৯০% কম রেডিয়েশনযুক্ত তাত্ক্ষণিক ডিজিটাল রেডিওগ্রাফি ও ইমেজ ডিসপ্লে।',
-  },
-  {
     id: 4,
     category: 'smiles',
     src: '/images/gallery-4.svg',
@@ -136,7 +127,7 @@ export default function Gallery() {
               key={tab.key}
               type="button"
               onClick={() => setActiveFilter(tab.key)}
-              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all min-h-[40px] focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] ${
+              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all min-h-[40px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] ${
                 activeFilter === tab.key
                   ? 'bg-[#072444] text-white shadow-md shadow-[#072444]/25 border border-cyan-400/30'
                   : 'bg-[#8DD0F5]/20 text-slate-700 hover:bg-[#8DD0F5]/35 border border-[#78C4EF]/45'
@@ -202,7 +193,7 @@ export default function Gallery() {
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] min-h-[44px]"
+              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] min-h-[44px]"
             >
               <span>{showAll ? t('gallery.seeLess') : `${t('gallery.seeMore')} (${filteredItems.length})`}</span>
               <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`} />
@@ -226,7 +217,7 @@ export default function Gallery() {
             type="button"
             onClick={handleCloseLightbox}
             aria-label="Close image lightbox"
-            className="absolute top-4 right-4 z-50 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-white"
+            className="absolute top-4 right-4 z-50 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <X className="w-6 h-6" />
           </button>
@@ -239,7 +230,7 @@ export default function Gallery() {
               handlePrev();
             }}
             aria-label="Previous image"
-            className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-50 p-2.5 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-white"
+            className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-50 p-2.5 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
@@ -252,7 +243,7 @@ export default function Gallery() {
               handleNext();
             }}
             aria-label="Next image"
-            className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-50 p-2.5 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-white"
+            className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-50 p-2.5 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <ChevronRight className="w-6 h-6" />
           </button>

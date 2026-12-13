@@ -56,7 +56,7 @@ export default function FAQ() {
                   type="button"
                   onClick={() => toggleAccordion(faq.id)}
                   aria-expanded={isOpen}
-                  className="w-full py-5 px-6 sm:px-7 flex items-center justify-between gap-4 text-left focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] rounded-3xl min-h-[58px]"
+                  className="w-full py-5 px-6 sm:px-7 flex items-center justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] rounded-3xl min-h-[58px]"
                 >
                   <span className={`text-sm sm:text-base font-bold transition-colors ${
                     isOpen ? 'text-[#072444]' : 'text-[#072444] hover:text-[#4A9BDA]'
@@ -86,7 +86,7 @@ export default function FAQ() {
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] min-h-[44px]"
+              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] min-h-[44px]"
             >
               <span>{showAll ? t('faq.seeLess') : `${t('faq.seeMore')} (${faqsData.length})`}</span>
               <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`} />

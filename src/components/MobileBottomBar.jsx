@@ -26,7 +26,7 @@ export default function MobileBottomBar() {
         {/* Call Now */}
         <a
           href={`tel:${clinicData.phoneRaw}`}
-          className="flex flex-col items-center justify-center py-2 px-1 text-slate-700 hover:text-[#072444] active:scale-95 transition-transform min-h-[48px] rounded-xl hover:bg-sky-50 focus:outline-none focus:ring-2 focus:ring-sky-400"
+          className="flex flex-col items-center justify-center py-2 px-1 text-slate-700 hover:text-[#072444] active:scale-95 transition-transform min-h-[48px] rounded-xl hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
           aria-label="Call clinic directly"
         >
           <div className="w-8 h-8 rounded-full bg-sky-50 flex items-center justify-center mb-1 text-[#072444] border border-sky-100">
@@ -40,7 +40,7 @@ export default function MobileBottomBar() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center justify-center py-2 px-1 text-emerald-700 hover:text-emerald-800 active:scale-95 transition-transform min-h-[48px] rounded-xl hover:bg-emerald-50 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="flex flex-col items-center justify-center py-2 px-1 text-emerald-700 hover:text-emerald-800 active:scale-95 transition-transform min-h-[48px] rounded-xl hover:bg-emerald-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
           aria-label="Chat on WhatsApp"
         >
           <div className="w-8 h-8 rounded-full bg-emerald-100 flex items-center justify-center mb-1 text-emerald-600">
@@ -53,7 +53,7 @@ export default function MobileBottomBar() {
         <Link
           to="/#appointment"
           onClick={handleBookClick}
-          className="flex flex-col items-center justify-center py-2 px-1 text-[#072444] hover:text-[#0c3966] active:scale-95 transition-transform min-h-[48px] rounded-xl bg-sky-50/70 hover:bg-sky-100/80 focus:outline-none focus:ring-2 focus:ring-sky-400 border border-sky-100"
+          className="flex flex-col items-center justify-center py-2 px-1 text-[#072444] hover:text-[#0c3966] active:scale-95 transition-transform min-h-[48px] rounded-xl bg-sky-50/70 hover:bg-sky-100/80 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 border border-sky-100"
           aria-label="Jump to appointment booking form"
         >
           <div className="w-8 h-8 rounded-full bg-[#072444] flex items-center justify-center mb-1 text-white shadow-sm shadow-[#072444]/20">

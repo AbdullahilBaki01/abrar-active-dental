@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
+    "calculator": "Cost Calculator",
     "whyUs": "Why Us",
     "doctors": "Doctors",
     "gallery": "Gallery",
@@ -129,7 +130,10 @@
     "reviewOnFb": "Review us on Facebook",
     "fbCommunity": "Join our Facebook community for dental health tips and updates.",
     "seeMore": "See More Reviews",
-    "seeLess": "Show Less"
+    "seeLess": "Show Less",
+    "videosTitle": "Watch Our Clinic Videos & Reels",
+    "videosDesc": "See our modern dental care, clinic environment, and patient moments directly from our official Facebook page.",
+    "watchOnFb": "Watch on Facebook"
   },
   "faq": {
     "subtitle": "GOT QUESTIONS?",
@@ -208,5 +212,29 @@
     "call": "Call Now",
     "whatsapp": "WhatsApp",
     "book": "Book Visit"
+  },
+  "calculator": {
+    "badge": "TRANSPARENT PRICING",
+    "title": "Dental Treatment Cost Calculator",
+    "subtitle": "Select your required dental treatments below to get an instant realistic cost estimate in BDT. No hidden surprises.",
+    "presetLabel": "Popular Treatment Combos:",
+    "allFilter": "All Procedures",
+    "searchPlaceholder": "Search treatment (e.g. scaling, filling, braces)...",
+    "selectedCount": "selected",
+    "clearAll": "Clear Selection",
+    "quantityLabel": "Teeth / Units:",
+    "summaryTitle": "Your Treatment Estimate",
+    "summarySubtitle": "Calculated based on standard clinical cases in Dhaka",
+    "emptyStateTitle": "No treatments selected yet",
+    "emptyStateDesc": "Select one or more procedures from the list to see an itemized breakdown and estimated total cost.",
+    "selectSuggestedBtn": "Add Checkup & Scaling",
+    "totalEstimate": "Total Estimated Cost",
+    "durationNote": "Approx. Clinic Visits",
+    "disclaimer": "Notice: This calculation is an estimate for standard clinical procedures. The final cost may vary slightly based on oral condition, tooth position, and complexity assessed during personal consultation with our dentist.",
+    "btnWhatsapp": "Send Estimate to WhatsApp",
+    "btnBook": "Book Appointment with this Estimate",
+    "callDirect": "Have questions? Call directly:",
+    "remove": "Remove",
+    "estTime": "Est. Time / Visits:"
   }
 }

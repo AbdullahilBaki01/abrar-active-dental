@@ -93,10 +93,10 @@ export const clinicData = {
     },
     {
       id: "modern_tech",
-      title: "Modern Equipment & Low-Dose X-Ray",
-      titleBn: "আধুনিক ডিজিটাল সরঞ্জাম ও এক্স-রে",
-      desc: "High precision dental operatory chair and digital diagnostic imaging.",
-      descBn: "সঠিক ডায়াগনোসিসের জন্য আধুনিক ডেন্টাল চেয়ার এবং ডিজিটাল এক্স-রে।",
+      title: "Modern Dental Equipment",
+      titleBn: "আধুনিক ডেন্টাল সরঞ্জাম",
+      desc: "High precision dental operatory chair and modern clinical tools.",
+      descBn: "সঠিক চিকিৎসার জন্য আধুনিক ডেন্টাল চেয়ার এবং উন্নত ক্লিনিক্যাল সরঞ্জাম।",
       icon: "Sparkles",
     },
     {

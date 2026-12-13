@@ -110,7 +110,7 @@ export default function Services({ onSelectService }) {
                   <button
                     type="button"
                     onClick={() => handleBookService(service.id)}
-                    className="px-5 py-2 text-xs font-bold text-white bg-gradient-to-r from-[#072444] to-[#0c3966] hover:from-[#4A9BDA] hover:to-[#072444] active:scale-95 rounded-full shadow-sm hover:shadow-md hover:shadow-[#4A9BDA]/25 transition-all focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] min-h-[38px]"
+                    className="px-5 py-2 text-xs font-bold text-white bg-gradient-to-r from-[#072444] to-[#0c3966] hover:from-[#4A9BDA] hover:to-[#072444] active:scale-95 rounded-full shadow-sm hover:shadow-md hover:shadow-[#4A9BDA]/25 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] min-h-[38px]"
                   >
                     {t('services.bookThis')}
                   </button>
@@ -135,7 +135,7 @@ export default function Services({ onSelectService }) {
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-[#4A9BDA] min-h-[44px]"
+              className="inline-flex items-center gap-2 px-7 py-3 text-sm font-bold text-[#072444] bg-[#8DD0F5]/25 hover:bg-[#8DD0F5]/40 active:scale-95 border border-[#78C4EF]/60 rounded-full shadow-sm hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4A9BDA] min-h-[44px]"
             >
               <span>{showAll ? t('services.seeLess') : `${t('services.seeMore')} (${servicesData.length})`}</span>
               <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`} />

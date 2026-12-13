@@ -19,7 +19,7 @@ export const doctorsData = [
     specialityBn: "জেনারেল ডেন্টিস্ট্রি, ওরাল সার্জারি, রুট ক্যানেল ও এস্থেটিক কেয়ার",
     bio: "Dedicated to pain-free dental procedures, preventive preservation of natural teeth, and compassionate family oral healthcare at Kalshi, Dhaka.",
     bioBn: "ব্যথামুক্ত ডেন্টাল চিকিৎসা, প্রাকৃতিক দাঁতের সুরক্ষা এবং মিরপুর কালশী এলাকার রোগীদের হাসিমুখে পরিবারভিত্তিক ডেন্টাল কেয়ার প্রদানে নিবেদিতপ্রাণ।",
-    photo: "/images/doctor-2.svg", // Female doctor avatar
+    photo: "/images/dr-arifa-rahman.jpg",
     availability: "Saturday – Thursday (5:00 PM – 10:00 PM), Friday (4:00 PM – 9:00 PM)",
     availabilityBn: "শনিবার – বৃহস্পতিবার (বিকাল ৫:০০ – রাত ১০:০০), শুক্রবার (বিকাল ৪:০০ – রাত ৯:০০)",
   },

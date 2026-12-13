@@ -1,5 +1,6 @@
 import { clinicData } from '../data/clinic';
 import { normalizePhoneForWhatsApp } from './validators';
+import { toBengaliNumber } from '../data/pricing';
 
 /**
  * Builds formatted text message for WhatsApp appointment request
@@ -71,3 +72,58 @@ export function generateGeneralWhatsAppUrl(language = 'en') {
     : 'Hello Abrar Active Dental, I would like to inquire about dental consultation & appointments.';
   return `https://wa.me/${cleanClinicNumber}?text=${encodeURIComponent(defaultText)}`;
 }
+
+/**
+ * Generates direct wa.me link with encoded treatment estimate calculation
+ */
+export function generateWhatsAppEstimateUrl({
+  selectedTreatments = [],
+  totalMin = 0,
+  totalMax = 0,
+  language = 'en',
+}) {
+  const isBn = language === 'bn';
+  const cleanClinicNumber = normalizePhoneForWhatsApp(clinicData.whatsapp);
+
+  if (selectedTreatments.length === 0) {
+    return generateGeneralWhatsAppUrl(language);
+  }
+
+  const lines = isBn
+    ? [
+        `*🦷 দাঁতের চিকিৎসার খরচের এস্টিমেট ও পরামর্শ — আবরার একটিভ ডেন্টাল*`,
+        ``,
+        `আমি আপনাদের ওয়েবসাইট প্রাইসিং ক্যালকুলেটরে নিচের চিকিৎসাগুলোর আনুমানিক খরচ নির্বাচন করেছি:`,
+        ``,
+        ...selectedTreatments.map((item, idx) => {
+          const itemMinStr = toBengaliNumber(item.itemMin.toLocaleString('en-IN'));
+          const itemMaxStr = toBengaliNumber(item.itemMax.toLocaleString('en-IN'));
+          const qtyStr = item.qty > 1 ? ` (${toBengaliNumber(item.qty)}টি)` : '';
+          return `${toBengaliNumber(idx + 1)}. *${item.nameBn}*${qtyStr}\n   আনুমানিক: ৳${itemMinStr} – ৳${itemMaxStr}`;
+        }),
+        ``,
+        `💰 *সর্বমোট আনুমানিক খরচ:* ৳${toBengaliNumber(totalMin.toLocaleString('en-IN'))} – ৳${toBengaliNumber(totalMax.toLocaleString('en-IN'))}`,
+        ``,
+        `_এই চিকিৎসার জন্য ডাক্তারের পরামর্শ ও সুবিধাজনক অ্যাপয়েন্টমেন্ট সময় জানতে চাচ্ছি। ধন্যবাদ!_`,
+      ]
+    : [
+        `*🦷 Dental Treatment Cost Estimate — Abrar Active Dental*`,
+        ``,
+        `I selected the following treatments on your website pricing calculator:`,
+        ``,
+        ...selectedTreatments.map((item, idx) => {
+          const itemMinStr = item.itemMin.toLocaleString('en-IN');
+          const itemMaxStr = item.itemMax.toLocaleString('en-IN');
+          const qtyStr = item.qty > 1 ? ` (${item.qty} units)` : '';
+          return `${idx + 1}. *${item.nameEn}*${qtyStr}\n   Estimated: ৳${itemMinStr} – ৳${itemMaxStr}`;
+        }),
+        ``,
+        `💰 *Total Estimated Range:* ৳${totalMin.toLocaleString('en-IN')} – ৳${totalMax.toLocaleString('en-IN')}`,
+        ``,
+        `_I would like to book a consultation regarding this treatment estimate. Thank you!_`,
+      ];
+
+  const message = lines.join('\n');
+  return `https://wa.me/${cleanClinicNumber}?text=${encodeURIComponent(message)}`;
+}
+

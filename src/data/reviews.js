@@ -80,3 +80,34 @@ export const reviewsData = [
     source: "Patient feedback",
   },
 ];
+
+/**
+ * OFFICIAL FACEBOOK REELS & VIDEO SHOWCASE
+ * Embedded cleanly inside the Reviews section with direct Facebook fallback links.
+ */
+export const reviewVideosData = [
+  {
+    id: "fb-reel-1",
+    url: "https://www.facebook.com/reel/1178982514590748",
+    titleEn: "Patient Care & Clinic Highlight #1",
+    titleBn: "রোগীর যত্ন ও ক্লিনিক ভিডিও #১",
+    tagEn: "Facebook Reel",
+    tagBn: "ফেসবুক রিল",
+  },
+  {
+    id: "fb-reel-2",
+    url: "https://www.facebook.com/reel/4186232895002638",
+    titleEn: "Patient Care & Clinic Highlight #2",
+    titleBn: "রোগীর যত্ন ও ক্লিনিক ভিডিও #২",
+    tagEn: "Facebook Reel",
+    tagBn: "ফেসবুক রিল",
+  },
+  {
+    id: "fb-reel-3",
+    url: "https://www.facebook.com/reel/1125673229977042",
+    titleEn: "Patient Care & Clinic Highlight #3",
+    titleBn: "রোগীর যত্ন ও ক্লিনিক ভিডিও #৩",
+    tagEn: "Facebook Reel",
+    tagBn: "ফেসবুক রিল",
+  },
+];
