@@ -147,8 +147,8 @@ Drop your photos into [`public/images/`](file:///f:/abrar/public/images/):
 
 - [x] Clinic WhatsApp & hotline number configured (+880 1718-768931).
 - [x] Clinic address and area configured (House#75, Block#E, Road#2, 1216 Kalshi Rd, Dhaka 1216).
-- [x] Primary dental surgeon configured (Dr. Arifa Rahman).
+- [x] Primary dental surgeon configured (Dr. Arifa Khatun).
 - [x] Friday hours confirmed (4:00 PM – 9:00 PM) and maps geo coordinates updated.
-- [ ] Add verified BMDC registration number for Dr. Arifa Rahman.
+- [ ] Add verified BMDC registration number for Dr. Arifa Khatun.
 - [ ] Replace SVG illustrations in `/public/images/` with official clinic and doctor photographs.
 - [ ] Connect custom domain in Vercel/Netlify and update `sitemap.xml` / canonical tags.

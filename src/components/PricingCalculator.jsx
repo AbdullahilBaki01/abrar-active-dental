@@ -38,11 +38,7 @@ export default function PricingCalculator({ onBookWithEstimate }) {
   const [searchQuery, setSearchQuery] = useState('');
 
   // Selected treatments state: { [treatmentId]: { qty: number } }
-  // Default to consultation & scaling for immediate preview
-  const [selectedMap, setSelectedMap] = useState({
-    consultation: { qty: 1 },
-    scaling: { qty: 1 },
-  });
+  const [selectedMap, setSelectedMap] = useState({});
 
   // Mobile Bottom Sheet modal state
   const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
@@ -177,10 +173,10 @@ export default function PricingCalculator({ onBookWithEstimate }) {
 
     // Build human readable notes summary
     const summaryText = isBn
-      ? `ক্যালকুলেটর এস্টিমেট: ${selectedItems
+      ? `খরচের এস্টিমেট: ${selectedItems
           .map((i) => `${i.nameBn}${i.qty > 1 ? ` (${toBengaliNumber(i.qty)}টি)` : ''}`)
           .join(', ')} | সম্ভাব্য মোট খরচ: ${formatBDT(totalMin, true)} – ${formatBDT(totalMax, true)}`
-      : `Calculator Estimate: ${selectedItems
+      : `Cost Estimate: ${selectedItems
           .map((i) => `${i.nameEn}${i.qty > 1 ? ` (${i.qty} units)` : ''}`)
           .join(', ')} | Estimated Range: ${formatBDT(totalMin, false)} – ${formatBDT(totalMax, false)}`;
 
@@ -536,7 +532,9 @@ export default function PricingCalculator({ onBookWithEstimate }) {
                 </span>
                 <div className="mt-1 text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight">
                   {selectedItems.length === 0 ? (
-                    <span className="text-slate-400 text-xl font-medium">৳ ০ – ০</span>
+                    <span className="text-slate-400 text-xl font-medium">
+                      {isBn ? '৳ ০ – ০' : '৳ 0 – 0'}
+                    </span>
                   ) : (
                     <>
                       <span>{formatBDT(totalMin, isBn)}</span>
@@ -632,7 +630,7 @@ export default function PricingCalculator({ onBookWithEstimate }) {
                   type="button"
                   onClick={handleBookWithEstimate}
                   disabled={selectedItems.length === 0}
-                  className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-sky-400 to-cyan-300 hover:from-sky-300 hover:to-cyan-200 active:scale-[0.98] text-[#072444] font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition-all min-h-[46px] focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-200"
+                  className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-sky-400 to-cyan-300 hover:from-sky-300 hover:to-cyan-200 active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none text-[#072444] font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition-all min-h-[46px] focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-200"
                 >
                   <Calendar className="w-4 h-4 text-[#072444] shrink-0" />
                   <span>{t('calculator.btnBook')}</span>

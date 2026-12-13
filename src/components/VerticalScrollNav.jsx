@@ -11,7 +11,7 @@ export default function VerticalScrollNav() {
     { id: 'hero', nameEn: 'Home', nameBn: 'শুরু' },
     { id: 'why-us', nameEn: 'Why Us', nameBn: 'কেন আমরা' },
     { id: 'services', nameEn: 'Services', nameBn: 'সেবাসমূহ' },
-    { id: 'calculator', nameEn: 'Cost Estimator', nameBn: 'খরচ হিসাব' },
+    { id: 'calculator', nameEn: 'Cost Estimation', nameBn: 'খরচ এস্টিমেশন' },
     { id: 'doctors', nameEn: 'Doctors', nameBn: 'ডাক্তার' },
     { id: 'reviews', nameEn: 'Reviews', nameBn: 'রিভিউ' },
     { id: 'faq', nameEn: 'FAQ', nameBn: 'প্রশ্নাবলি' },

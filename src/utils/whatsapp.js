@@ -93,7 +93,7 @@ export function generateWhatsAppEstimateUrl({
     ? [
         `*🦷 দাঁতের চিকিৎসার খরচের এস্টিমেট ও পরামর্শ — আবরার একটিভ ডেন্টাল*`,
         ``,
-        `আমি আপনাদের ওয়েবসাইট প্রাইসিং ক্যালকুলেটরে নিচের চিকিৎসাগুলোর আনুমানিক খরচ নির্বাচন করেছি:`,
+        `আমি আপনাদের ওয়েবসাইটের কস্ট এস্টিমেশনে নিচের চিকিৎসাগুলোর আনুমানিক খরচ নির্বাচন করেছি:`,
         ``,
         ...selectedTreatments.map((item, idx) => {
           const itemMinStr = toBengaliNumber(item.itemMin.toLocaleString('en-IN'));
@@ -109,7 +109,7 @@ export function generateWhatsAppEstimateUrl({
     : [
         `*🦷 Dental Treatment Cost Estimate — Abrar Active Dental*`,
         ``,
-        `I selected the following treatments on your website pricing calculator:`,
+        `I selected the following treatments on your website cost estimation tool:`,
         ``,
         ...selectedTreatments.map((item, idx) => {
           const itemMinStr = item.itemMin.toLocaleString('en-IN');

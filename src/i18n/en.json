@@ -2,7 +2,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
-    "calculator": "Cost Calculator",
+    "calculator": "Cost Estimation",
     "whyUs": "Why Us",
     "doctors": "Doctors",
     "gallery": "Gallery",
@@ -27,7 +27,7 @@
     "trustChip3": "Modern Equipment",
     "trustChip4": "Gentle & Pain-Managed",
     "featureDoctor": "Consultant In Clinic Today",
-    "featureDoctorName": "Dr. Arifa Rahman",
+    "featureDoctorName": "Dr. Arifa Khatun",
     "featureDoctorDegree": "BDS, PGT (Oral & Dental Surgery)",
     "featureDoctorReg": "BMDC Registered Dental Surgeon",
     "rating": "4.9/5 Rating (250+ Patients)",
@@ -215,7 +215,7 @@
   },
   "calculator": {
     "badge": "TRANSPARENT PRICING",
-    "title": "Dental Treatment Cost Calculator",
+    "title": "Dental Treatment Cost Estimation",
     "subtitle": "Select your required dental treatments below to get an instant realistic cost estimate in BDT. No hidden surprises.",
     "presetLabel": "Popular Treatment Combos:",
     "allFilter": "All Procedures",

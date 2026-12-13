@@ -185,14 +185,14 @@ export default function AppointmentForm({
         {/* Appointment Form Card - Mobile First Spacing */}
         <div className="bg-white/95 rounded-2xl sm:rounded-3xl p-4 sm:p-8 lg:p-10 border border-[#8DD0F5]/50 shadow-[0_12px_40px_rgba(74,155,218,0.12)]">
           
-          {/* Estimated note alert if coming from pricing calculator */}
-          {formData.notes && formData.notes.includes('Estimate') && (
+          {/* Estimated note alert if coming from cost estimation */}
+          {formData.notes && (formData.notes.includes('Estimate') || formData.notes.includes('এস্টিমেট')) && (
             <div className="mb-6 p-3.5 rounded-xl bg-sky-50 border border-sky-200/90 text-xs sm:text-sm text-sky-950 flex items-start justify-between gap-2.5">
               <div className="flex items-start gap-2">
                 <Sparkles className="w-4 h-4 text-sky-600 shrink-0 mt-0.5" />
                 <div>
                   <strong className="font-bold block text-[#072444]">
-                    {isBn ? 'ক্যালকুলেটরের হিসাব যুক্ত হয়েছে:' : 'Treatment Estimate Included:'}
+                    {isBn ? 'আনুমানিক খরচের হিসাব যুক্ত হয়েছে:' : 'Treatment Estimate Included:'}
                   </strong>
                   <span className="text-slate-600 text-xs">{formData.notes}</span>
                 </div>

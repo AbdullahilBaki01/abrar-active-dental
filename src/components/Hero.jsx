@@ -49,14 +49,14 @@ export default function Hero() {
     {
       id: 'dentist',
       num: isBn ? 'কনসালটেন্ট' : 'Doctor',
-      image: '/images/dr-arifa-rahman.jpg',
-      alt: 'Dr. Arifa Rahman - BMDC Registered Dental Surgeon',
+      image: '/images/dr-arifa-khatun.jpg',
+      alt: 'Dr. Arifa Khatun - BMDC Registered Dental Surgeon',
       isPortrait: true,
       icon: Stethoscope,
       iconColor: 'text-cyan-200',
       gradient: 'from-transparent via-slate-950/20 to-[#072444]/95',
       glow: 'from-sky-400/20 via-transparent to-transparent',
-      title: isBn ? 'ডাঃ আরিফা রহমান' : 'Dr. Arifa Rahman',
+      title: isBn ? 'ডাঃ আরিফা খাতুন' : 'Dr. Arifa Khatun',
       desc: isBn
         ? 'বিডিএস, পিজিটি • বিএমডিসি নিবন্ধিত ডেন্টাল সার্জন ও কনসালটেন্ট।'
         : 'BDS, PGT • BMDC Registered Dental Surgeon & Lead Consultant.',
